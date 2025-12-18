@@ -1,0 +1,38 @@
+.header__wrapper{
+    margin-top: 47px;
+    backdrop-filter: blur(25px);
+    background-color: #FFFFFF0D;
+    padding: 21px;
+    border-radius: 110px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 243px;
+}
+.header__list{
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+}
+.header__href{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFFBF;
+}
+.header__btn1{
+    background-color: #FFFFFF1A;
+    padding: 18px 36px;
+    border-radius: 28px;
+    border: none;
+}
+.header__btn2{
+    background-color: #5F00FF;
+    padding: 18px 36px;
+    border-radius: 28px;
+    border: none;
+}
